@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101014">
+  <title>From Scent to Space — WebXR Hand Navigation</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <main id="app">
+    <section class="topbar">
+      <div>
+        <div class="eyebrow">EXPERIMENTAL WORKSHOP · QUEST 3</div>
+        <h1>From Scent <span>to Space.</span></h1>
+        <p class="subtitle">EEG-informed spatial prototype · hand-tracked navigation</p>
+      </div>
+      <div class="actions">
+        <button id="enter-vr" class="primary">Enter VR</button>
+        <button id="start-camera">Start Camera</button>
+        <button id="stop-camera" disabled>Stop Camera</button>
+        <button id="reset">Reset Position</button>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <div id="viewport" aria-label="Interactive 3D architectural environment">
+        <div class="hint">Desktop: WASD / arrows to move · drag to look · pinch gestures when camera is enabled</div>
+        <div id="vr-hud">HAND NAVIGATION READY</div>
+      </div>
+      <aside class="panel">
+        <h2>Live diagnostics</h2>
+        <dl>
+          <dt>XR session</dt><dd id="xr-status">Not active</dd>
+          <dt>Hand tracking</dt><dd id="hand-status">Not active</dd>
+          <dt>Tracked hand</dt><dd id="active-hand">—</dd>
+          <dt>Active gesture</dt><dd id="active-gesture">None</dd>
+          <dt>Forward speed</dt><dd id="forward-speed">0.00 m/s</dd>
+          <dt>Turn speed</dt><dd id="turn-speed">0.00 rad/s</dd>
+          <dt>Scale</dt><dd>1:70 source → 1:1 experience</dd>
+          <dt>FPS</dt><dd id="fps">—</dd>
+        </dl>
+        <div class="camera-box">
+          <video id="camera-video" playsinline muted></video>
+          <canvas id="landmark-canvas"></canvas>
+          <p id="message" role="status">Ready. Start with desktop controls or enter VR on Quest 3.</p>
+        </div>
+        <div class="legend">
+          <span><i class="pink"></i> Interactive / data-responsive</span>
+          <span><i class="grey"></i> Reference geometry</span>
+        </div>
+      </aside>
+    </section>
+    <footer>
+      <strong>Prototype note:</strong> the scene is a navigation test environment. Replace the sample geometry with your own architectural model and connect the shared, consented EEG dataset to the parameter mapping.
+    </footer>
+  </main>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
