@@ -1,0 +1,8 @@
+{
+  "name": "webxr-quest3-hand-navigation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}

@@ -1,68 +1,7 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101014">
-  <title>From Scent to Space — WebXR Hand Navigation</title>
-  <link rel="stylesheet" href="./css/style.css">
-  <script type="importmap">
-  {
-    "imports": {
-      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
-      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
-    }
-  }
-  </script>
-</head>
-<body>
-  <main id="app">
-    <section class="topbar">
-      <div>
-        <div class="eyebrow">EXPERIMENTAL WORKSHOP · QUEST 3</div>
-        <h1>From Scent <span>to Space.</span></h1>
-        <p class="subtitle">EEG-informed spatial prototype · hand-tracked navigation</p>
-      </div>
-      <div class="actions">
-        <button id="enter-vr" class="primary">Enter VR</button>
-        <button id="start-camera">Start Camera</button>
-        <button id="stop-camera" disabled>Stop Camera</button>
-        <button id="reset">Reset Position</button>
-      </div>
-    </section>
-
-    <section class="workspace">
-      <div id="viewport" aria-label="Interactive 3D architectural environment">
-        <div class="hint">Desktop: WASD / arrows to move · drag to look · pinch gestures when camera is enabled</div>
-        <div id="vr-hud">HAND NAVIGATION READY</div>
-      </div>
-      <aside class="panel">
-        <h2>Live diagnostics</h2>
-        <dl>
-          <dt>XR session</dt><dd id="xr-status">Not active</dd>
-          <dt>Hand tracking</dt><dd id="hand-status">Not active</dd>
-          <dt>Tracked hand</dt><dd id="active-hand">—</dd>
-          <dt>Active gesture</dt><dd id="active-gesture">None</dd>
-          <dt>Forward speed</dt><dd id="forward-speed">0.00 m/s</dd>
-          <dt>Turn speed</dt><dd id="turn-speed">0.00 rad/s</dd>
-          <dt>Scale</dt><dd>1:70 source → 1:1 experience</dd>
-          <dt>FPS</dt><dd id="fps">—</dd>
-        </dl>
-        <div class="camera-box">
-          <video id="camera-video" playsinline muted></video>
-          <canvas id="landmark-canvas"></canvas>
-          <p id="message" role="status">Ready. Start with desktop controls or enter VR on Quest 3.</p>
-        </div>
-        <div class="legend">
-          <span><i class="pink"></i> Interactive / data-responsive</span>
-          <span><i class="grey"></i> Reference geometry</span>
-        </div>
-      </aside>
-    </section>
-    <footer>
-      <strong>Prototype note:</strong> the scene is a navigation test environment. Replace the sample geometry with your own architectural model and connect the shared, consented EEG dataset to the parameter mapping.
-    </footer>
-  </main>
-  <script type="module" src="./js/main.js"></script>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>From Scent to Space — Experiments</title><style>
+*{box-sizing:border-box}body{margin:0;background:#0b0d14;color:#f2eee9;font-family:Arial,sans-serif;padding:7vh 7vw}.eyebrow{letter-spacing:.22em;color:#c99580;font-size:11px}h1{font-size:clamp(32px,6vw,64px);margin:12px 0}p{color:#a9aab4;line-height:1.6;max-width:680px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:44px}.card{border:1px solid #343543;background:#141722;padding:25px;min-height:230px;display:flex;flex-direction:column;justify-content:space-between}.num{color:#c99580;font-size:11px;letter-spacing:.18em}.card h2{font-size:22px}.card p{font-size:13px}.card a{color:#f0b69c;text-decoration:none;font-weight:bold;letter-spacing:.08em;font-size:12px}.card a:hover{text-decoration:underline}footer{margin-top:55px;color:#6e7280;font-size:11px}
+</style></head><body><div class="eyebrow">EXPERIMENTAL WORKSHOP · PROJECT ARCHIVE</div><h1>From Scent to Space</h1><p>Three independent iterations of the WebXR spatial exploration. Select a trial to open its own experience. Earlier iterations are preserved separately.</p><section class="grid">
+<article class="card"><div><div class="num">TRIAL 01</div><h2>Initial WebXR Prototype</h2><p>First navigable spatial prototype with desktop and headset-oriented interaction.</p></div><a href="./trial-01/">OPEN TRIAL 01 ↗</a></article>
+<article class="card"><div><div class="num">TRIAL 02</div><h2>Magical Hands</h2><p>Second iteration focused on hand tracking, gestures and object interaction.</p></div><a href="./trial-02/">OPEN TRIAL 02 ↗</a></article>
+<article class="card"><div><div class="num">TRIAL 03</div><h2>SCENTSCAPE</h2><p>A three-chamber parametric environment exploring material origin, perception and EEG-inspired spatial rhythm.</p></div><a href="./trial-03/">OPEN TRIAL 03 ↗</a></article>
+</section><footer>Each trial is stored in its own folder. Trial 03 currently uses clearly labelled illustrative parameters pending the shared dataset.</footer></body></html>

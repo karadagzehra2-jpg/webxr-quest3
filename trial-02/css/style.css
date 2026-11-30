@@ -1,0 +1,33 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#101014;--panel:#19191f;--line:#303039;--text:#f2f0f3;--muted:#a5a1aa;--pink:#e34b9d}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 Inter,Arial,sans-serif}
+#app{max-width:1600px;margin:auto;padding:24px}
+.topbar{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:18px}
+.eyebrow{font-size:10px;letter-spacing:.18em;color:var(--pink);font-weight:700}
+h1{font-size:clamp(32px,5vw,58px);line-height:1;margin:10px 0;letter-spacing:-.06em;font-weight:600}
+h1 span{color:var(--pink)}
+.subtitle{margin:0;color:var(--muted)}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+button{border:1px solid #55515d;border-radius:4px;background:#24232a;color:var(--text);padding:10px 13px;font:inherit;cursor:pointer}
+button:hover{border-color:var(--pink)}
+button:disabled{opacity:.4;cursor:not-allowed}
+button.primary{background:var(--pink);border-color:var(--pink);color:#170d14;font-weight:700}
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:14px;min-height:600px}
+#viewport{position:relative;min-height:600px;background:#e9e8e8;border:1px solid var(--line);overflow:hidden}
+#viewport canvas{display:block;width:100%;height:100%}
+.hint{position:absolute;z-index:2;left:14px;bottom:12px;color:#333;background:#ffffffd9;padding:7px 10px;border-radius:3px;font-size:11px;pointer-events:none}
+#vr-hud{position:absolute;z-index:2;top:12px;left:12px;padding:6px 9px;border-radius:3px;background:#17141bbd;color:#ffb6da;font:10px/1.2 monospace;letter-spacing:.1em;pointer-events:none}
+.panel{background:var(--panel);border:1px solid var(--line);padding:18px}
+h2{font-size:16px;margin:0 0 14px}
+dl{display:grid;grid-template-columns:1fr auto;gap:8px 10px;margin:0 0 18px;font-size:12px}
+dt{color:var(--muted)}dd{margin:0;text-align:right;font-family:ui-monospace,monospace;color:#fff}
+.camera-box{position:relative;background:#0c0c0f;min-height:150px;border:1px solid var(--line);overflow:hidden}
+#camera-video,#landmark-canvas{display:none;width:100%;height:auto;transform:scaleX(-1)}
+#landmark-canvas{position:absolute;inset:0;width:100%;height:100%}
+#message{font-size:11px;color:var(--muted);padding:10px;margin:0;min-height:42px}
+.legend{display:grid;gap:8px;margin-top:14px;color:var(--muted);font-size:11px}
+.legend i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px}
+.pink{background:var(--pink)}.grey{background:#888}
+footer{padding:16px 2px;color:var(--muted);font-size:11px}
+footer strong{color:var(--text)}
+@media(max-width:900px){.topbar{display:block}.actions{margin-top:16px}.workspace{grid-template-columns:1fr}.panel{order:2}#viewport{min-height:55vh}}
